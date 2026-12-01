@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Instructor setup for the Kubernetes demo. Run inside a GitHub Codespace:
+# Instructor setup for the Kubernetes demo. Run from the repository folder:
 #   bash k8s-demo.sh
 # Installs kind and kubectl, creates a local cluster, builds the image and runs 3 replicas.
 set -euo pipefail
